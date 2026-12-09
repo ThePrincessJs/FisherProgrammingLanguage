@@ -62,7 +62,7 @@ Parsing takes the lead as it takes around 9.0314 ms to finish. Lexing just has t
 # Architecture
 
 ## Diagram
-![Architecture diagram](PhotoForReadME\ArchitectualDiagram.png)
+![Architecture diagram](PhotoForReadME/ArchitectualDiagram.png)
 
 ## AI Usage Note
 AI assistance was used during development and debugging for reviewing code changes, structuring tests, designing measurement metrics, and assistance brainstorming architectual diagram; all code and test runs were executed and verified in the terminal. The AI used was Gemini.
