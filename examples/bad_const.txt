@@ -1,0 +1,3 @@
+commandment groups = 3;
+commandment attendees = 2 + groups * 4;
+attendees = attendees + 1;

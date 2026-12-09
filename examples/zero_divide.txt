@@ -1,0 +1,3 @@
+appoint groups = 5;
+appoint attendees = 1/0;
+attendees = attendees/0;
